@@ -1,0 +1,1 @@
+This is my Course Journal for BCB420S.
