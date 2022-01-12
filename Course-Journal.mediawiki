@@ -1,4 +1,10 @@
 This is my Course Journal for BCB420S.
 
 __TOC__
-= Student Wiki =
+= 1 Initial Setup =
+
+== 1.1 Account Setup ==
+* Submitted issue with github name and accepted 2 invitations, 1 for repo and other for the BCB420 team
+* Set Student Wiki page under the home
+** Am not sure what will go under the Wiki's home page yet
+* Set Course Journal tab under the student wiki
