@@ -15,11 +15,15 @@ Date started: 2021-1-11; completed: 2021-1-11
 
 == 1.2 Docker Setup ==
 
-Time estimated: 1 h; taken  h;<br/>
+Time estimated: 1 h; taken 4 h;<br/>
 Date started: 2021-1-14; completed: 2021-1-14
 
-* Downloaded and installed Docker app from the provided link
-* Opened Windows Powershell and within the BCB420 folder that I newly created, I run the following code in the Powershell:
-<pre> docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2021 </pre>
-
+1. Downloaded and installed Docker app from the provided link
+2. Opened Windows Powershell and within the BCB420 folder that I newly created, I run the following code in the Powershell:
+<pre> docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2022 </pre>
+** The image <tt> risserlin/bcb420-base-image:winter2022 </tt> was successfully pulled from the docker
+3. Entered <tt>localhost:8787</tt> into the Microsoft Edge browser and typed in username (rstudio) and password (changeit)
+** Change password by letting <tt>PASSWORD=\<something else\></tt>
+4. Created and saved first notebook in the "projects" > "Documents" > "BCB420".
+** Successfully accessed the first notebook from the computer!! 
 
