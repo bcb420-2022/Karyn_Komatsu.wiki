@@ -4,6 +4,12 @@ __TOC__
 = 1 Initial Setup =
 
 == 1.1 Account Setup ==
+
+<div class="time-estimate">
+Time estimated: 5 h; taken 8 h;<br/>
+Date started: 2021-11-15; completed: 2021-11-19
+</div>
+
 * Submitted issue with github name and accepted 2 invitations, 1 for repo and other for the BCB420 team
 * Set Student Wiki page under the home
 ** Am not sure what will go under the Wiki's home page yet
