@@ -57,9 +57,9 @@ Already familiar.
 
 * If ''df'' was dataframe with 6 rows x 2 columns such that:
 <pre>
-a <- -1, 0, 1, 2, 3, 4          # 6 elements
-b <- -1, -2, -3, -4, -5, -6     # 6 elements
-df <-  data.frame(a,b)          # data frame with 1st col a, 2nd col b
+a = -1, 0, 1, 2, 3, 4          # 6 elements
+b = -1, -2, -3, -4, -5, -6     # 6 elements
+df =  data.frame(a,b)          # data frame with 1st col a, 2nd col b
 </pre>
 
 then, we subset the values by:
