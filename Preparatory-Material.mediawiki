@@ -42,8 +42,19 @@ Familiar with material...
 * NOTE:
 ** -1:4 = -1, 0, 1, 2, 3, 4
 ** -(1:4) = -1, -2, -3, -4
-
 ==1.7 R Dataframes ==
+Already familiar.
+
+== 1.8 R Lists ==
+* Use indices or names (in $"<name>") to access component
+
+== 1.9 Subset & Filter in R ==
+
+* '''element''' is NOT necessarily scalar. Can be row / column / other data structure, but single element CANNOT be collection / seq.
+* "[]" extract 1+ elements 
+* "[[]]" extract exactly 1 element defined within that inner bracket 
+* $ "extracts" a single named element
+
 * If ''df'' was dataframe with 6 rows x 2 columns such that:
 <pre>
 a <- -1, 0, 1, 2, 3, 4          # 6 elements
@@ -52,22 +63,22 @@ df <-  data.frame(a,b)          # data frame with 1st col a, 2nd col b
 </pre>
 then, we subset the values by:
 <pre>
-> df[, 2]
--1 -2 -3 -4 -5 -6   # Elements of 2nd column: b
+> df[, 2]           # Elements of 2nd column: b
+-1 -2 -3 -4 -5 -6
 > df[6,]            # Elements of 6th row
   a  b
 6 4 -6
-> df[-5 ,]          # Exclude 5th row
-   a  b             # ie. Elements except 5th row (due to -5)
+> df[-c(2, 5) ,]    # Exclude 2nd A.N.D 5th row
+   a  b             # ie. Elements except 2nd and 5th row (due to -c(2,5))
 1 -1 -1
-2  0 -2
 3  1 -3
 4  2 -4
 6  4 -6
 </pre>
 
-== 1.8 R Lists ==
+* Now, finding values in database
+== 1.10 Control Structures ==
 
-== 1.9 Subset & Filter in R ==
+== 1.11 R Functions; 1.12 R Plots ==
 
-
+== 1.13 Coding Style ==
