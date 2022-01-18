@@ -5,10 +5,22 @@ __TOC__
 
 == 1.1 Installing R; 1.2 Setting up R ==
 
-Time estimated: 1 h; taken 2 h;<br/>
-Date started: 2021-1-11; completed: 2021-1-11
+Time estimated: 0.5 h; taken 0.5 h;<br/>
+Date started: 2021-1-17; completed: 2021-1-17
 
-* Submitted issue with github name and accepted 2 invitations, 1 for repo and other for the BCB420 team
-* Set Student Wiki page under the home
-** Am not sure what will go under the Wiki's home page yet
-* Set Course Journal tab under the student wiki
+* RStudio was already installed from previous courses
+* '''Docker will be used''' instead of RStudio app in this course. Refer [https://github.com/bcb420-2022/Karyn_Komatsu/wiki/Course-Journal#12_Docker_Setup here] on how to open the localhost page.
+* Use '''SOS package''' to find which packages you need! Code is below, adapted from [https://bcb420-2022.github.io/R_basics/r-install.html#finding-packages Course Wiki]
+<pre>
+if (! requireNamespace("sos", quietly=TRUE)) {
+    install.packages("sos")
+}
+library(help = sos)       # basic information
+browseVignettes("sos")    # available vignettes
+ 
+sos::findFn("moving average")
+</pre> 
+* Use code below to install packages iff you haven't done so already.
+<tt> if (! requireNamespace("seqinr", quietly = TRUE)) {
+    install.packages("seqinr")
+} </tt>
