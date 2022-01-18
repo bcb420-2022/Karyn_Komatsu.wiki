@@ -56,16 +56,16 @@ Already familiar.
 * $ "extracts" a single named element
 
 * If ''df'' was dataframe with 6 rows x 2 columns such that:
-<code>
+<tt>
 a <- -1, 0, 1, 2, 3, 4          # 6 elements
 b <- -1, -2, -3, -4, -5, -6     # 6 elements
 df <-  data.frame(a,b)          # data frame with 1st col a, 2nd col b
-</code>
+</tt>
 then, we subset the values by:
 <tt>
-> df[, 2]           # Elements of 2nd column: b
+\> df[, 2]           # Elements of 2nd column: b
 -1 -2 -3 -4 -5 -6
-> df[6,]            # Elements of 6th row
+\> df[6,]            # Elements of 6th row
   a  b
 6 4 -6
 > df[-c(2, 5) ,]    # Exclude 2nd A.N.D 5th row
