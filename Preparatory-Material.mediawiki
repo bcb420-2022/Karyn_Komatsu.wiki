@@ -56,11 +56,11 @@ Already familiar.
 * $ "extracts" a single named element
 
 * If ''df'' was dataframe with 6 rows x 2 columns such that:
-<pre>
+<text>
 a <- -1, 0, 1, 2, 3, 4          # 6 elements \n
 b <- -1, -2, -3, -4, -5, -6     # 6 elements
 df <- data.frame(a,b)           # data frame with 1st col a, 2nd col b
-</pre>
+</text>
 
 then, we subset the values by:
 
