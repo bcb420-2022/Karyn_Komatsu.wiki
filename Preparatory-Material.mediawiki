@@ -1,10 +1,97 @@
 This is my Preparatory Material to prepare for BCB420S Prerequisite Check Quiz.
 
 __TOC__
+
+= 2 Bioinformatics Basics =
+Time estimated: 3 h; taken 1 h;<br/>
+Date started: 2021-1-25; completed: 2021-1-25
+
+== 2.1 Abstraction ==
+Remember to ask: What is essential and what can be stripped away when describing biological entities?
+
+; What is Abstraction?
+* Bioinfo is about modelling biology so that we can compute its properties. Think about...
+** Representation of biology as data
+** What data means
+** Operations with data entities
+** How does operations work
+
+; Common Problems
+* We are working with models / representations and NOT the actual biological entities
+* Common problems include
+** '''Poor''' abstraction: missing details of info
+*** missing key biological properties that it cannot answer RQ
+** '''Ambiguous''' abstraction: unknown info
+*** protein may have multiple homologues in related organism, meaning we don't know which gene is responsible for this protein. Hence, geneID is unknown.
+** '''Non-unique''' abstractions: Confusing, non-unique info
+*** protein w/ multi-function ; same protein names for different, unrelated proteins in different organism
+** '''Unstable''' abstractions: Outdated info. Abstraction changed.
+*** Cross-references to older abstractions may be outdated and inaccurate. Different abstractions could be used.
+
+; Structuring Abstraction
+* Define labels
+** Numerically controlled vocabulary: Unique ID Number (ex. # of protons for elements; Calcium is 20)
+** Synomously controlled vocabulary: Specific name that follows some format (ex. "calcium" and NOT "Calcium", "Ca", "Ca^2+" etc)
+* Define structures
+** Ontology: Useful when exchanging data between parts of different databases
+
+== 2.2 Storing Data ==
+
+; Data Formats
+* GBFF = GenBank Flat Files
+* XML = Xtended Markup Language: Markup of data elements by:
+** standalone open/close tags
+** metadata (ex. dtd file link, ver of xml etc) stated in tags
+** MUST have link to dtd (document type definition) file that defines xml
+** ''extremely'' hard to read
+* JSON = Java Script Object Notation: Defines data in pairs of "key : value".
+** human ''legible'' than xml
+** Very popular, so useful for data exchange
+
+; Data Implementation
+1) Computer's File system
+** Each table (ex. "protein", "sequences", "function" etc) = Directory = Folder
+** Each record (ex. specific types of "protein" like cdc6) = txt file (ex. JSON format)
+2) Spreadsheet
+** Use '''R''' for analysis and '''NOT''' the excel itself
+** Export as .csv (comma separated values) or tab separated values and import on R
+3) R
+** R lists and dataframes to store data
+4) "REAL" Database
+** Ex. MySQL, Maria DB, Postgres
+** More features than just storing / retrieving data
+
+== 2.3 Bioinformatics Databases ==
+
+'''Database''': Layered system of components to store.
+
+; Interface : 4 types of "Users"
+1) Normal User
+** GUI (graphical user interface) like websites to dynamically display data, where site changes accordingly to underlying data
+2) Applications
+** Need auto, multiple queries
+** NO mouse-clicks or manual entries of data
+3) Information System (ie. another database)
+** use stable accession keys for crossref
+4) DBA: DataBase Administrator
+** command line interface is used to manage user privilege (chmod), change packages and storage process, tweak performance etc
+
+; Query system 
+* Evaluate all interaction requests
+* access actual storage engine in appropriate schema
+
+; Storage Management (aka Database Engine)
+* add / delete / retrieve data and modify existing records 
+* Follow the ACID rule:
+A) Atomicity: Transactions of information completely succeed (100% finished) or fail (0% finished). NO PARTIAL transaction.
+C) Consistency: All transaction changes database to a valid state to another valid state. Define the states.
+I) Isolation: Finish one, then move to next. Transaction cannot overwrite each other at the same time. One must be done after the other is done, in sequential order.
+D) Durability: Once a transaction has been committed, it is committed regardless of accidents like powerloss / crashes
+
 = 1 R Basics =
 
 '''NOTE''': I have only summarized what I did not know. Previous experience in R has already covered many of the things written in this unit.
-Time estimated: 1 h; taken 1 h;<br/>
+Time estimated: 1 h; taken 1.5 h;<br/>
 Date started: 2021-1-17; completed: 2021-1-17
 
 == 1.1 Installing R; 1.2 Setting up R ==
@@ -84,3 +171,6 @@ then, we subset the values by:
 == 1.11 R Functions; 1.12 R Plots ==
 
 == 1.13 Coding Style ==
+
+= References =
+* https://bcb420-2022.github.io/Bioinfo_Basics/ by Professor Ruth Isserlin
