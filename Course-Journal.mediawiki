@@ -14,7 +14,7 @@ __TOC__
 * Could be looking at mRNA to understand the gene "expression", so '''NOT''' necessarily only looking at genes
 
 ;4 types of Expression Data
-#1) Microarray expression
+1) Microarray expression
 * powerful but ancient, ppl transitioning to Bulk RNASeq Expression ('''use for this course''') or Single Cell RNASeq Expression Data
 * Take expression of mRNA in cell => this is a "chip"
 ** Within the chip, there are "wells"
@@ -22,14 +22,14 @@ __TOC__
 * Compare the strength of lights caused by probes
 * More gene expression in gene A than gene B if the probe light was stronger
 * '''Restrictions''':
-**# Number of probes
-**# Undiscovered genes may not get probes attached
+*# Number of probes
+*# Undiscovered genes may not get probes attached
 
 Q) Does gene A: gene B ratio being 4:1 have to do with anything about the strength of probe reaction? (Since more genes does not imply more gene expression, due to transcription process)
 
-#2) Bulk RNASeq Expression
-#3) Single Cell RNASeq Expression
-#4) Protein Expression data using Mass spectrometry
+2) Bulk RNASeq Expression
+3) Single Cell RNASeq Expression
+4) Protein Expression data using Mass spectrometry
 
 
 = 2 Prepping for RBasics Quiz =
