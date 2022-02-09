@@ -28,6 +28,14 @@ __TOC__
 Q) Does gene A: gene B ratio being 4:1 have to do with anything about the strength of probe reaction? (Since more genes does not imply more gene expression, due to transcription process)
 
 2) Bulk RNASeq Expression
+* Sequence partial genome (not entire) to get idea of gene expression level
+* WTF: Identify transcripts of your target gene
+** There are isoforms (variances) in transcripts doesn't matter bc looking at expression level
+** counts = How many times you've seen diff transcript at given gene
+* '''More counts = MORE gene expression'''
+* longer gene, higher chance of pieces of that gene coming up
+
+
 3) Single Cell RNASeq Expression
 4) Protein Expression data using Mass spectrometry
 
