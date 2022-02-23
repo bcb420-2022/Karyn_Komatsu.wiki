@@ -3,8 +3,24 @@ This is my Course Journal for BCB420S.
 __TOC__
 
 =4 Normalization and Identifier Mapping=
-==4.1 Data Cleaning==
 
+This section describes how the data was prepared for analysis in Assignment 2 and 3.
+
+==4.1 Data Cleaning==
+We must be careful of 
+* Outliers
+** There were some outliers observed in my dataset that involves non-genetic related names for the records
+*** Each record had a column "Title" where almost all records had HUGO symbol as their "Title"
+*** There were 9 records that had dates instead of the HUGO symbol in the "Title" section. These records were removed, as we could not identify which gene these records are supposed to represent, meaning that we cannot use them for analysis.
+* Ensemble gene ID's that cannot be retrieved
+** This is called "ID loss" where the ID gets outdated and researchers no longer can access that gene information
+** My dataset was already in HUGO symbols, so there was no need to convert the ID (this was purely coincidental!)
+
+==4.2 Normalization==
+* NOTE FOR MY FUTURE SELF:
+** '''BEWARE of which ylim and xlim''' you are setting for the plot. These control the window of the plot, and messing up on this value will cause you to go through '''large amount of time debugging for such a small mistake!!'''
+** Use <tt>recordPlot()</tt> function for saving the plots created using <tt>plot()</tt> function (ie. not ggplot)
+** Perhaps, ggplot may be used next time for the data distribution plots, as the aethetics are much more flexible 
 
 = 3 Retrieving RNA Seq Data from GEO =
 
