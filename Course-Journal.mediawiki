@@ -21,6 +21,8 @@ We must be careful of
 ** '''BEWARE of which ylim and xlim''' you are setting for the plot. These control the window of the plot, and messing up on this value will cause you to go through '''large amount of time debugging for such a small mistake!!'''
 ** Use <tt>recordPlot()</tt> function for saving the plots created using <tt>plot()</tt> function (ie. not ggplot)
 ** Perhaps, ggplot may be used next time for the data distribution plots, as the aethetics are much more flexible 
+* Trimmed-Mean method was used as a normalization method
+** This study is based on 7 pancreatic cell samples of non-diabetic donors' and 6 pancreatic cell samples of type I diabetic donors' -> The technical errors are more likely to vary between each pancreas, meaning that we should take a sample-based approach (ie. TMM method)
 
 = 3 Retrieving RNA Seq Data from GEO =
 
