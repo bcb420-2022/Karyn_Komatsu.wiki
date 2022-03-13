@@ -2,7 +2,9 @@ This is my Course Journal for BCB420S.
 
 __TOC__
 
-=4 Normalization and Identifier Mapping=
+= 5 **Assignment 2** Differential Analysis=
+
+=4 **Assignment 1** Normalization and Identifier Mapping=
 
 This section describes how the data was prepared for analysis in Assignment 2 and 3.
 
