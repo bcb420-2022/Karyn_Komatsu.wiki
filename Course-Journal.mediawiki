@@ -8,11 +8,11 @@ __TOC__
 
 This section describes how the differential analysis and over-expression analysis were conducted on the data prepared in Assignment 1.
 
-==5.2 Over-Expression Analysis by Gprofiler
+==5.2 Over-Expression Analysis by Gprofiler==
 
 * Most of the work is very intuitive, in fact the most code-involving part of this analysis is the process of separating the list of gene names into 2 groups below and to save them as text file
-** ```Significantly upregulated genes``` group: <tt>adj.P.Val < 0.05 & logFC > 0 <\tt>
-** ```Significantly downregulated genes``` group: <tt>adj.P.Val < 0.05 & logFC < 0 <\tt>
+** '''Significantly upregulated genes''' group: <tt>adj.P.Val < 0.05 & logFC > 0 <\tt>
+** '''Significantly downregulated genes''' group: <tt>adj.P.Val < 0.05 & logFC < 0 <\tt>
 * Use <tt>write.table()</tt> function to save the list of gene names.
 * Input the file to the Gprofiler with settings...
 ** p-value = 0.05
@@ -44,11 +44,11 @@ This section describes how the differential analysis and over-expression analysi
 * Created a heatmap by fitting a model into the data
 ** After fitting the model to the data, we calculated the p-value and logFC (log2 of fold change) for each of the data points (ie. genes) as shown in p-value Calculation section
 * Heatmap is color coded into three groups
-** ```Upregulated genes```: Significant genes (p-value < threshold = 0.01 for heatmap) with logFC > 0
+** '''Upregulated genes''': Significant genes (p-value < threshold = 0.01 for heatmap) with logFC > 0
 *** we could've set condition to logFC > C = some constant like 0.5 for example
-** ```Downregulated genes```: Significant genes (p-value < threshold = 0.01 for heatmap) with logFC < 0
+** '''Downregulated genes''': Significant genes (p-value < threshold = 0.01 for heatmap) with logFC < 0
 *** we could've set condition to logFC > - C = some constant like - 0.5 for example
-** ```Other genes```: NON-significant genes (p-value >= threshold = 0.01 for heatmap) or significant genes with logFC == 0
+** '''Other genes''': NON-significant genes (p-value >= threshold = 0.01 for heatmap) or significant genes with logFC == 0
 * The threshold for logFC can basically be anything as long as it is logFC > +C for upregulated, logFC < -C for downregulated, and logFC between - C to + C for Other.
 
 =4 **Assignment 1** Normalization and Identifier Mapping=
