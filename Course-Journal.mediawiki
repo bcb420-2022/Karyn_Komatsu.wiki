@@ -2,7 +2,54 @@ This is my Course Journal for BCB420S.
 
 __TOC__
 
+=6 Lecture 9 GSEA analysis method for Assignment 3=
+
 = 5 **Assignment 2** Differential Analysis=
+
+This section describes how the differential analysis and over-expression analysis were conducted on the data prepared in Assignment 1.
+
+==5.2 Over-Expression Analysis by Gprofiler
+
+* Most of the work is very intuitive, in fact the most code-involving part of this analysis is the process of separating the list of gene names into 2 groups below and to save them as text file
+** ```Significantly upregulated genes``` group: <tt>adj.P.Val < 0.05 & logFC > 0 <\tt>
+** ```Significantly downregulated genes``` group: <tt>adj.P.Val < 0.05 & logFC < 0 <\tt>
+* Use <tt>write.table()</tt> function to save the list of gene names.
+* Input the file to the Gprofiler with settings...
+** p-value = 0.05
+** correction method = Benjamini Hochberg
+** Database / dataset = GO:BP = Gene Ontology: Biological Process
+** Click the button "run query"
+* The results were screenshotted and added to the html produced for the Assignment 2
+* The lists for upregulated genes and downregulated genes were both annotated for metabolic biological processes, which makes sense considering how we are looking at diabete type I (disease that interfere with metabolism) patients 
+
+==5.1 Differential Expression Analysis==
+
+;SetUp
+* Loading the data
+** Data was loaded by simply using write.table function on the normalized data from A1 and reading that saved data using read.table function.
+* Setting threshold
+** Threshold was set to 0.05 by convention. This was to avoid p-hacking, which is an unethical statistical practice that involves manipulating the threshold to get the desired result.
+** However, the threshold of 0.01 was used for the heat map specifically, for the simplicity of the visual. (Lower threshold implies that there will be equivalent or lower number of "significant" genes with p-values below the threshold. This means that there will be less genes expressed in the heatmap, making the visual less complex.)
+
+;p-value Calculation
+* Benjamini Hochberg correction method 
+** p-value correction method to adjust the p-value
+** very popular in the field of bioinformatics
+* Volcano plot was conducted using the p-value corrected.
+** NOTE: Volcano plot = scatterplot of: 
+*** y-variable = -log10(p-value) 
+*** x-variable = log2(fold change)
+
+;Heat map
+* Created a heatmap by fitting a model into the data
+** After fitting the model to the data, we calculated the p-value and logFC (log2 of fold change) for each of the data points (ie. genes) as shown in p-value Calculation section
+* Heatmap is color coded into three groups
+** ```Upregulated genes```: Significant genes (p-value < threshold = 0.01 for heatmap) with logFC > 0
+*** we could've set condition to logFC > C = some constant like 0.5 for example
+** ```Downregulated genes```: Significant genes (p-value < threshold = 0.01 for heatmap) with logFC < 0
+*** we could've set condition to logFC > - C = some constant like - 0.5 for example
+** ```Other genes```: NON-significant genes (p-value >= threshold = 0.01 for heatmap) or significant genes with logFC == 0
+* The threshold for logFC can basically be anything as long as it is logFC > +C for upregulated, logFC < -C for downregulated, and logFC between - C to + C for Other.
 
 =4 **Assignment 1** Normalization and Identifier Mapping=
 
