@@ -2,7 +2,13 @@ This is my Course Journal for BCB420S.
 
 __TOC__
 
-=6 Lecture 9 GSEA analysis method for Assignment 3=
+=6 Lecture 9 Non-thresholded GSEA analysis method for Assignment 3=
+
+;Non-thresholded GSEA (Gene Set Enrichment Analysis)
+* In assignment 2, we used ```thresholded``` ORA where we used ranked gene list find the significantly up/down regulated (or more specifically, significantly over or under expressed) genes by using hypothesis test and setting a p-value threshold of 0.05. 
+* However, thresholded ORA is vulnerable to p-hacking where the p-value threshold may be set lower/higher to accept less/more genes as "significant"
+* GSEA involves 
+
 
 = 5 **Assignment 2** Differential Analysis=
 
